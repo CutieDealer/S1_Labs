@@ -2,10 +2,7 @@
 
 _"To everyone she was a dealer. To me, she was the answer to a question I never bothered to study."_
 
-*The CODES or METHODS or PROCEDURES provided may not be accurate.
-
-*Test before submitting.
-
-*All the best!
-
+*The CODES or METHODS or PROCEDURES provided may not be accurate.\n
+*Test before submitting.\n
+*All the best!\n
 *The Dealer takes no responsibility if aliens abduct you for using these CODES or METHODS or PROCEDURES.
