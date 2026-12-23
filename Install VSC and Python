@@ -12,6 +12,6 @@ code --install-extension ms-python.debugpy
 code --install-extension eamodio.gitlens
 
 python -m pip install --upgrade pip
-python -m pip install numpy pandas matplotlib requests flask beautifulsoup4 jupyter
+python -m pip install numpy pandas matplotlib requests flask beautifulsoup4 jupyter scikit-learn
 
-These use Microsoft's documented WinGet installation approach and the VS Code extension system.
+If you encounter errors with sklearn, try rolling-back to an older version of python
