@@ -12,6 +12,6 @@ code --install-extension ms-python.debugpy
 code --install-extension eamodio.gitlens
 
 python -m pip install --upgrade pip
-python -m pip install numpy pandas matplotlib requests flask beautifulsoup4 jupyter scikit-learn
+python -m pip install numpy pandas matplotlib requests flask beautifulsoup4 jupyter scikit-learn sympy pycryptodome cryptography phe pillow
 
 If you encounter errors with sklearn, try rolling-back to an older version of python
